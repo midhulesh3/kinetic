@@ -64,7 +64,7 @@
 <body>
 <div class="container">
   <h1>Privacy Policy</h1>
-  <p class="subtitle">Kinetic &nbsp;·&nbsp; Last updated: December 21, 2026</p>
+  <p class="subtitle">Kinetic &nbsp;·&nbsp; Last updated: December 29, 2026</p>
 
   <p>Kinetic is a fitness app for keeping up with your exercise alongside friends. This page says what the app stores, where, and who can see it.</p>
 
@@ -72,9 +72,13 @@
   <table>
     <tr><th>Data</th><th>Why</th><th>Who sees it</th></tr>
     <tr><td>Name and avatar color</td><td>Shows who you are in your groups</td><td>Members of your groups</td></tr>
-    <tr><td>Email address</td><td>Signing in, and letting friends who know it invite you</td><td>Only you</td></tr>
+    <tr><td>Email address</td><td>Signing in, and letting friends who know it invite you</td><td>No other members</td></tr>
     <tr><td>Daily exercise minutes, streaks and points</td><td>Tracks your group goals</td><td>Members of your groups</td></tr>
     <tr><td>Reactions, day-off requests and votes</td><td>Group features you choose to use</td><td>Members of that group</td></tr>
+    <tr><td>Number of runs per day</td><td>Running challenges</td><td>Members of your groups, as challenge progress</td></tr>
+    <tr><td>Strength workouts and plans, if your version has the Train tab</td><td>Backs them up and keeps your devices in sync</td><td>No other members</td></tr>
+    <tr><td>Time zone</td><td>Counts each day correctly where you are</td><td>No other members</td></tr>
+    <tr><td>Sign-in records: time, IP address and device type</td><td>Keeps you signed in and protects accounts</td><td>No other members</td></tr>
     <tr><td>User ID</td><td>Identifies your account</td><td>Members of your groups, inside the app's data</td></tr>
   </table>
   <p>You sign in with Google or Apple. We receive your name and email from them, never your password. With Apple you can hide your email.</p>
@@ -82,23 +86,27 @@
   <h2>Apple Health</h2>
   <p>With your permission, Kinetic:</p>
   <ul>
-    <li><strong>Reads exercise minutes and workouts.</strong> Your total minutes for the day are stored with your groups and shown to their members. Other workout details are not uploaded.</li>
-    <li><strong>Reads your weight and active energy</strong> to estimate calories for strength workouts. They are used on your iPhone and not uploaded to us.</li>
+    <li><strong>Reads exercise minutes and workouts.</strong> Your total minutes for each day, and how many runs you did, are uploaded for your groups. Other details of these workouts, such as routes and heart rate, are not read or uploaded.</li>
+    <li><strong>Reads your weight and active energy</strong> to estimate calories for strength workouts. Your weight stays on your iPhone. The calories are saved with the workout.</li>
     <li><strong>Saves strength workouts you log</strong>, with their duration and calories, to Apple Health.</li>
   </ul>
   <p>Health data is never sold, used for advertising, or shared with data brokers. You can change access at any time in the Health app or in Settings.</p>
 
   <h2>Strength workouts</h2>
-  <p>The strength workouts and plans you log stay on your iPhone. If you choose to connect a server of your own in the Train tab, the app also copies them there. We can't see them.</p>
+  <p>Some versions of Kinetic have a Train tab for logging strength workouts. Your workouts, plans and notes, and any workout screenshots you add, are saved to your Kinetic account. Members of your groups can't see them; they only see your exercise minutes. Screenshots are deleted once their sets have been read into the workout.</p>
+
+  <h2>AI apps you connect</h2>
+  <p>Kinetic doesn't send your data to any AI company by itself. If you turn on "Let AI apps use my workouts" and connect an AI app, such as Claude, that app can read your workouts, plans, notes and workout screenshots, and change your plans. It can't see your groups or your account settings. The company behind it handles that data under its own privacy policy. You can turn this off at any time in the Train tab's settings, but that doesn't delete what the AI app has already received.</p>
 
   <h2>Where it is stored</h2>
-  <p>Account and group data is stored with Google Firebase, encrypted in transit and at rest. See <a href="https://firebase.google.com/support/privacy">Firebase's privacy information</a>. We don't sell your data, show ads, or track you across apps.</p>
+  <p>Your data is stored in the United States with Supabase, our hosting provider, encrypted in transit and at rest. See <a href="https://supabase.com/privacy">Supabase's privacy information</a>. The developer of Kinetic can access stored data when needed to run the app, fix problems or answer your requests. We don't sell your data, show ads, or track you across apps.</p>
+  <p>Kinetic used Google Firebase before this. The earlier copy there is kept for up to 30 days after the move, in case something goes wrong, and is then deleted.</p>
 
   <h2>How long we keep it</h2>
-  <p>Daily activity is kept for about 90 days. Everything else is kept until you delete it or your account.</p>
+  <p>Your data is kept until you delete it or your account. The app shows the last 90 days of daily activity. Day-off requests are removed a few days after the day they are for.</p>
 
   <h2>Deleting your data</h2>
-  <p>In the app, open Profile and choose Delete Account. This deletes your profile, your activity in every group, and any groups you run. Workouts saved to Apple Health stay there until you delete them in the Health app. You can also email us, and we'll delete your data within 30 days.</p>
+  <p>In the app, open Profile and choose Delete Account. This deletes your profile, your activity in every group, your strength workouts and plans, and any groups you run. If the earlier Firebase copy still exists, email us and we'll delete your data there too. Workouts saved to Apple Health stay there until you delete them in the Health app. You can also email us, and we'll delete your data within 30 days.</p>
 
   <h2>Children</h2>
   <p>Kinetic isn't for children under 13, and we don't knowingly collect their data. If you think a child has given us data, contact us and we'll delete it.</p>
